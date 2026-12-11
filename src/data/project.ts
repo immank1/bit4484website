@@ -99,23 +99,24 @@ export const currentWork = {
   how: "Volunteers staff the laundromat during the hours the program runs.",
   fundraisers: [
     {
-      name: "Percentage night",
+      name: "Namaste 25% Percentage Night",
       detail:
-        "A local restaurant donates a share of one evening's sales when customers mention the project.",
+        "A 25% percentage night hosted in partnership with Namaste to raise funds for Laundry Love.",
     },
     {
-      name: "LOVE coffee",
-      detail: "Coffee sold on campus, with the proceeds going to the program.",
+      name: "Baan Thai 10% Percentage Night",
+      detail:
+        "A 10% percentage night hosted in partnership with Baan Thai to raise funds for Laundry Love.",
     },
     {
-      name: "Pass the Plate",
+      name: "Pure Charity ($188.50 USD)",
       detail:
-        "A collection taken up at partner gatherings and community events.",
+        "Raised $188.50 USD through Pure Charity directly involved with Laundry Love.",
     },
     {
-      name: "The Hamper",
+      name: "Bake Sale Table Stand",
       detail:
-        "A standing donation hamper, hosted on campus by local clubs.",
+        "A bake sale hosted at a table stand to raise funds directly for Laundry Love.",
     },
   ],
 };

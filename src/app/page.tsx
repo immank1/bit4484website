@@ -54,7 +54,7 @@ export default function Home() {
           <p>{currentWork.what}</p>
           <p>{currentWork.how}</p>
           <p className="text-muted">
-            Our team&apos;s active mission this semester is securing critical program funding through four coordinated fundraising initiatives:
+            Our team&apos;s mission this semester focused on securing critical program funding through four fundraising initiatives:
           </p>
         </div>
 
