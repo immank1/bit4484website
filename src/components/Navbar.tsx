@@ -93,6 +93,12 @@ export default function Navbar() {
       category: "Deliverables",
     },
     {
+      label: "Project Report",
+      href: "/documents/project-report",
+      badge: "Report",
+      category: "Deliverables",
+    },
+    {
       label: "Communication Management Plan",
       href: "/documents/communication-management-plan",
       badge: "Plan",
@@ -311,7 +317,7 @@ export default function Navbar() {
           <div className="pt-2">
             <div className="flex items-center justify-between px-3 text-xs font-semibold uppercase tracking-wider text-muted">
               <span>Quick Document Access</span>
-              <span className="text-[10px] text-accent font-medium">11 Files</span>
+              <span className="text-[10px] text-accent font-medium">12 Files</span>
             </div>
             <div className="mt-1 space-y-0.5 pl-2 max-h-72 overflow-y-auto">
               {docLinks.map((item) => {

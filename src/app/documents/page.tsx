@@ -110,6 +110,15 @@ const projectDeliverables: DocItem[] = [
     description:
       "Final project retrospective evaluating outcomes ($500 raised, Blacksburg Living feature, Excel finance tracker), challenges faced, and recommendations for future teams.",
   },
+  {
+    title: "Project Report",
+    href: "/documents/project-report",
+    badge: "Final Report",
+    format: "Scrollable PDF",
+    iconType: "pdf",
+    description:
+      "Comprehensive final report summarizing 95 logged team hours, $500 raised, sponsor deliverables (Excel tracker, Instagram, Blacksburg Living), challenges, and reflections.",
+  },
 ];
 
 const meetingMinutesLogs: DocItem[] = [
@@ -240,7 +249,7 @@ export default function DocumentsHubPage() {
           >
             <span className="inline-block h-2 w-2 rounded-full bg-accent-orange" />
             <span>Project Deliverables</span>
-            <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-[10px] text-muted">5</span>
+            <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-[10px] text-muted">6</span>
           </a>
           <a
             href="#meeting-minutes-log"
@@ -332,7 +341,7 @@ export default function DocumentsHubPage() {
             </p>
           </div>
           <span className="text-xs font-semibold text-accent-orange uppercase tracking-wider">
-            5 Deliverables
+            6 Deliverables
           </span>
         </div>
 
