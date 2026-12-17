@@ -37,15 +37,16 @@ export default function RiskAnalysisPage() {
 
         {/* Action Buttons */}
         <div className="flex flex-wrap items-center gap-2.5 sm:shrink-0">
-          <Link
-            href="/documents/risk-analysis-presentation"
-            className="inline-flex items-center gap-2 rounded-lg border border-rule bg-background px-4 py-2.5 text-xs font-semibold text-foreground shadow-2xs transition hover:border-accent hover:text-accent"
+          <a
+            href="/documents/risk-analysis.pptx"
+            download="Risk_Analysis_Laundry_Love.pptx"
+            className="inline-flex items-center gap-2 rounded-lg bg-accent-orange px-4 py-2.5 text-xs font-semibold text-white shadow-2xs transition hover:bg-accent-orange/90"
           >
             <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5" />
+              <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
             </svg>
-            <span>View Slides (.pptx)</span>
-          </Link>
+            <span>Download .PPTX</span>
+          </a>
           <a
             href="/documents/risk-analysis.pdf"
             target="_blank"

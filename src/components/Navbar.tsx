@@ -9,7 +9,15 @@ export default function Navbar() {
   const pathname = usePathname();
   const [docsOpen, setDocsOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [prevPathname, setPrevPathname] = useState(pathname);
   const dropdownRef = useRef<HTMLDivElement>(null);
+
+  // Close menus on route change without calling setState inside an effect
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
+    setDocsOpen(false);
+    setMobileMenuOpen(false);
+  }
 
   // Close dropdown on click outside or escape key
   useEffect(() => {
@@ -36,12 +44,6 @@ export default function Navbar() {
       document.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
-
-  // Close menus on route change
-  useEffect(() => {
-    setDocsOpen(false);
-    setMobileMenuOpen(false);
-  }, [pathname]);
 
   const isHomeActive = pathname === "/";
   const isAboutActive = pathname === "/about-us" || pathname === "/about";
@@ -85,6 +87,12 @@ export default function Navbar() {
       category: "Deliverables",
     },
     {
+      label: "Lessons Learned",
+      href: "/documents/lessons-learned",
+      badge: "Closing",
+      category: "Deliverables",
+    },
+    {
       label: "Communication Management Plan",
       href: "/documents/communication-management-plan",
       badge: "Plan",
@@ -95,12 +103,6 @@ export default function Navbar() {
       href: "/documents/summary-of-communications",
       badge: "Comms",
       category: "Project Docs",
-    },
-    {
-      label: "Risk Analysis Presentation",
-      href: "/documents/risk-analysis-presentation",
-      badge: "PPTX",
-      category: "Deliverables",
     },
     {
       label: "Stakeholders Register",

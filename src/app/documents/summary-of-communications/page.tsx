@@ -59,7 +59,7 @@ export default function SummaryOfCommunicationsPage() {
           </a>
           <a
             href="/documents/summary-of-communications.pdf"
-            download="Summary of Communications.pdf"
+            download="Sponsor_and_Stakeholder_Communication_Summary.pdf"
             className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-xs font-semibold text-white shadow-2xs transition hover:bg-accent/90"
           >
             <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -73,19 +73,19 @@ export default function SummaryOfCommunicationsPage() {
       {/* Highlights */}
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
-          <p className="text-xs uppercase tracking-wider text-muted font-semibold">Deliverable</p>
-          <p className="mt-1 text-lg font-semibold text-foreground">Communications Log</p>
-          <p className="mt-1 text-xs text-muted">Chronological summary of outreach &amp; meetings</p>
+          <p className="text-xs uppercase tracking-wider text-muted font-semibold">Coverage</p>
+          <p className="mt-1 text-lg font-semibold text-foreground">Sept 13 &ndash; Dec 9</p>
+          <p className="mt-1 text-xs text-muted">Full-semester sponsor &amp; stakeholder log</p>
         </div>
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
           <p className="text-xs uppercase tracking-wider text-accent font-semibold">Stakeholders Engaged</p>
           <p className="mt-1 text-lg font-semibold text-accent">Sponsors &amp; Businesses</p>
-          <p className="mt-1 text-xs text-muted">Jill Sible, Blacksburg Living, partner venues</p>
+          <p className="mt-1 text-xs text-muted">Jill Sible, Mimi Harris, Blacksburg Living, &amp; local venues</p>
         </div>
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
           <p className="text-xs uppercase tracking-wider text-accent-orange font-semibold">Outcomes</p>
-          <p className="mt-1 text-lg font-semibold text-accent-orange">Outreach Validations</p>
-          <p className="mt-1 text-xs text-muted">Editorial deadlines, promo codes, &amp; shift syncs</p>
+          <p className="mt-1 text-lg font-semibold text-accent-orange">Outreach &amp; Approvals</p>
+          <p className="mt-1 text-xs text-muted">Percent nights, logo usage, &amp; published feature</p>
         </div>
       </section>
 
@@ -95,7 +95,7 @@ export default function SummaryOfCommunicationsPage() {
           <span className="font-semibold uppercase tracking-wider">
             Scrollable Document Viewer
           </span>
-          <span className="font-mono">Summary of Communications.pdf</span>
+          <span className="font-mono">Sponsor and Stakeholder Communication Summary.pdf</span>
         </div>
 
         <div className="w-full overflow-hidden rounded-2xl border border-rule bg-neutral-100 shadow-sm">

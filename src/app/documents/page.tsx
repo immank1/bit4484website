@@ -42,7 +42,7 @@ const projectDocuments: DocItem[] = [
     format: "Scrollable PDF",
     iconType: "pdf",
     description:
-      "Chronological record of partner interactions, meetings with sponsor Jill Sible, local business percentage night partnerships, and Blacksburg Living media pitches.",
+      "Full-semester chronological record (Sept 13 – Dec 9) of sponsor meetings, local business outreach, restaurant percent nights, and the Blacksburg Living feature.",
   },
   {
     title: "Stakeholders Register",
@@ -77,11 +77,11 @@ const projectDeliverables: DocItem[] = [
   {
     title: "Project Schedule",
     href: "/documents/project-schedule",
-    badge: "Schedule Baseline",
-    format: "Scrollable PDF",
+    badge: "Final Schedule",
+    format: "PDF & Excel (.xlsx)",
     iconType: "pdf",
     description:
-      "Work breakdown schedule (WBS) mapping out semester timeline milestones, task ownership, partner coordination buffers, and fundraiser execution dates.",
+      "Final work breakdown schedule (WBS) tracking estimated and actual hours across Initiating, Planning, Executing, Monitoring, and Closing deliverables.",
   },
   {
     title: "Progress & Performance Report",
@@ -96,19 +96,19 @@ const projectDeliverables: DocItem[] = [
     title: "Risk Analysis",
     href: "/documents/risk-analysis",
     badge: "Risk Register",
+    format: "PDF & PPTX Slides",
+    iconType: "pdf",
+    description:
+      "Qualitative risk matrix evaluating event turnout, weather contingencies, business partner commitments, and mitigation plans, including the downloadable .pptx deck.",
+  },
+  {
+    title: "Lessons Learned",
+    href: "/documents/lessons-learned",
+    badge: "Closing Report",
     format: "Scrollable PDF",
     iconType: "pdf",
     description:
-      "Qualitative risk matrix evaluating event turnout, weather contingencies, business partner commitments, and structured risk mitigation plans.",
-  },
-  {
-    title: "Risk Analysis Presentation",
-    href: "/documents/risk-analysis-presentation",
-    badge: "Slide Deck Deliverable",
-    format: "PPTX & Scrollable Slides",
-    iconType: "presentation",
-    description:
-      "Presentation slide deck reviewing key risk ratings and mitigation responses, featuring an embedded scrollable slide deck preview and PowerPoint (.pptx) download.",
+      "Final project retrospective evaluating outcomes ($500 raised, Blacksburg Living feature, Excel finance tracker), challenges faced, and recommendations for future teams.",
   },
 ];
 
@@ -148,6 +148,24 @@ const meetingMinutesLogs: DocItem[] = [
     iconType: "log",
     description:
       "Progress review finalizing the Blacksburg Living questionnaire, establishing short-term vs long-term scope, and confirming October laundromat shifts.",
+  },
+  {
+    title: "Meeting 4: Fundraising Results, Lessons Learned & Instagram Recovery",
+    href: "/documents/meeting-minutes#meeting-4",
+    badge: "Nov 20, 2026",
+    format: "Minutes Log & PDF",
+    iconType: "log",
+    description:
+      "Sponsor session reviewing Roots and Namaste Kitchen fundraisers, Pure Charity progress, building a finance tracking spreadsheet, and rebuilding the banned Instagram page.",
+  },
+  {
+    title: "Meeting 5: Final Fundraising Results & Finance Tracking Spreadsheet",
+    href: "/documents/meeting-minutes#meeting-5",
+    badge: "Dec 9, 2026",
+    format: "Minutes Log & PDF",
+    iconType: "log",
+    description:
+      "Final semester meeting with Jill Sible reviewing total funds raised, celebrating the published Blacksburg Living article, and handing off the finance spreadsheet.",
   },
 ];
 
@@ -230,7 +248,7 @@ export default function DocumentsHubPage() {
           >
             <span className="inline-block h-2 w-2 rounded-full bg-emerald-600" />
             <span>Meeting Minutes Log</span>
-            <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-[10px] text-muted">4</span>
+            <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-[10px] text-muted">6</span>
           </a>
         </div>
       </header>
@@ -374,7 +392,7 @@ export default function DocumentsHubPage() {
             </p>
           </div>
           <span className="text-xs font-semibold text-emerald-700 uppercase tracking-wider">
-            4 Entries &bull; Fall 2026
+            6 Entries &bull; Fall 2026
           </span>
         </div>
 

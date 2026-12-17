@@ -51,12 +51,12 @@ export default function MeetingMinutesPage() {
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
           <p className="text-xs uppercase tracking-wider text-accent">Date Range</p>
           <p className="mt-1 text-base font-semibold text-accent sm:text-lg">
-            Sep 21 – Oct 16
+            Sep 21 – Dec 9
           </p>
         </div>
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
           <p className="text-xs uppercase tracking-wider text-accent-orange">Sponsor Sessions</p>
-          <p className="mt-1 text-2xl font-semibold text-accent-orange">2 Meetings</p>
+          <p className="mt-1 text-2xl font-semibold text-accent-orange">4 Meetings</p>
         </div>
         <div className="rounded-xl border border-rule bg-neutral-50/50 p-4">
           <p className="text-xs uppercase tracking-wider text-muted">Meeting Format</p>

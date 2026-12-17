@@ -253,6 +253,95 @@ export const meetingMinutes: MeetingMinute[] = [
       },
     ],
   },
+  {
+    id: "meeting-4",
+    number: "Meeting 4",
+    title: "Fundraising Results, Lessons Learned & Instagram Recovery",
+    date: "November 20, 2026",
+    time: "8:00 AM",
+    location: "Zoom",
+    attendees: ["Jill Sible (Sponsor)", "Sarah Veepujarla", "Jenna Skoric"],
+    absent: ["Immanuel Kim"],
+    summary:
+      "Sponsor check-in reviewing the Roots and Namaste Kitchen fundraisers, Pure Charity progress ($83 as of Nov 5), lessons learned on scheduling overlap, building a spreadsheet tracker for fundraising and grants, and rebuilding the banned Instagram page.",
+    pdfPath: "/documents/meeting-minutes/meeting-minutes-11-20.pdf",
+    downloadName: "Meeting_Minutes_11-20_Laundry_Love.pdf",
+    keyTopics: [
+      "Review of Roots miscommunication and successful Namaste Kitchen fundraiser",
+      "Lessons learned: avoiding same-week fundraiser overlap and church annual event conflicts",
+      "Pure Charity progress ($83 as of Nov 5) and $500 minimum payout threshold",
+      "Transitioning paper notebook records into a source-by-source finance tracking spreadsheet",
+      "Rebuilding Laundry Love's Instagram presence after unexpected account ban",
+    ],
+    actionItems: [
+      {
+        what: "Create a new Instagram page and rebuild followers",
+        who: "Team",
+        when: "As soon as possible",
+      },
+      {
+        what: "Build a spreadsheet to track fundraising by source",
+        who: "Team",
+        when: "Next meeting",
+      },
+      {
+        what: "Convert the notebook records into the spreadsheet using AI",
+        who: "Team",
+        when: "Next meeting",
+      },
+      {
+        what: "Write down what worked for future groups",
+        who: "Team",
+        when: "Before final report",
+      },
+      {
+        what: "Confirm event details with partners in writing to avoid miscommunication",
+        who: "Team",
+        when: "Before each fundraiser",
+      },
+    ],
+  },
+  {
+    id: "meeting-5",
+    number: "Meeting 5",
+    title: "Final Fundraising Results & Finance Tracking Spreadsheet",
+    date: "December 9, 2026",
+    time: "5:30 PM",
+    location: "Zoom",
+    attendees: [
+      "Jill Sible (Sponsor)",
+      "Sarah Veepujarla",
+      "Jenna Skoric",
+      "Immanuel Kim",
+    ],
+    absent: [],
+    summary:
+      "Final semester meeting with sponsor Jill Sible reviewing fundraising totals ($188.50 Pure Charity, $50 Baan Thai, $100 Namaste, plus Top of the Stairs tabling), celebrating the published Blacksburg Living feature, and handing off the finance tracking spreadsheet.",
+    pdfPath: "/documents/meeting-minutes/meeting-minutes-12-9.pdf",
+    downloadName: "Meeting_Minutes_12-9_Laundry_Love.pdf",
+    keyTopics: [
+      "Final fundraising totals: $188.50 Pure Charity, $50.00 Baan Thai, $100.00 Namaste, plus Dec 4 Top of the Stairs tabling",
+      "Blacksburg Living feature published and positively received by sponsor",
+      "Handoff and walkthrough of the finance tracking spreadsheet emailed to Jill Sible",
+    ],
+    actionItems: [
+      {
+        what: "Let the team know of any issues accessing the spreadsheet",
+        who: "Jill Sible",
+        when: "As needed",
+      },
+      {
+        what: "Adjust the spreadsheet to fit Laundry Love's needs",
+        who: "Jill Sible",
+        when: "Ongoing",
+      },
+      {
+        what: "Add the final tabling total to the spreadsheet",
+        who: "Team",
+        when: "As soon as possible",
+      },
+    ],
+  },
 ];
 
 
